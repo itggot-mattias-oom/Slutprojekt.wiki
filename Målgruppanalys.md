@@ -10,3 +10,5 @@ Lärare som stöter på problem med hårdvara för undervisning t.ex. projektore
 
 ### Tekniker
 
+Som vill kunna meddela elever eller lärare att det de har anmält är fixat och fungerar nu. 
+
